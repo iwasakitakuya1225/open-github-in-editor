@@ -1,0 +1,14 @@
+/* 旧 UI（details-menu）用 */
+.open-gh-cursor-menuitem {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* 新 UI（ActionList）: ラベル折り返し防止 */
+.open-gh-cursor-action-list-item .open-gh-cursor-action-list-label,
+[data-open-gh-cursor="menu"] [class^="prc-ActionList-ItemLabel"],
+[data-open-gh-cursor="line-menu"] [class^="prc-ActionList-ItemLabel"] {
+  white-space: nowrap;
+}

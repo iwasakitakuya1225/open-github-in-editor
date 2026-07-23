@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Open GitHub in Editor</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      body {
+        margin: 12px;
+        min-width: 320px;
+        line-height: 1.45;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      input[type="text"],
+      select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+      }
+      .row {
+        margin: 10px 0;
+      }
+      button {
+        margin-top: 8px;
+        padding: 6px 12px;
+      }
+      #status {
+        margin-top: 8px;
+        font-size: 12px;
+        min-height: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="font-size: 16px; margin: 0 0 12px">Open GitHub in Editor</h1>
+
+    <div class="row">
+      <label for="localRoot">ローカルリポジトリの親ディレクトリ</label>
+      <input
+        id="localRoot"
+        type="text"
+        placeholder="/Users/you/Documents/GitHub"
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+
+    <div class="row">
+      <label for="editor">開くエディタ</label>
+      <select id="editor">
+        <option value="cursor">Cursor</option>
+        <option value="vscode">VS Code</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label>
+        <input id="showOnFileHeaders" type="checkbox" checked />
+        ファイル右上「…」メニューに追加する
+      </label>
+    </div>
+    <div class="row">
+      <label>
+        <input id="showOnLineNumbers" type="checkbox" checked />
+        行の ▼ メニューに追加する
+      </label>
+    </div>
+
+    <button id="save" type="button">保存</button>
+    <div id="status"></div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
